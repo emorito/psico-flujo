@@ -779,13 +779,20 @@ export function InstrumentLibrary(props: InstrumentLibraryProps) {
             type="button"
             className="mobile-filter-btn"
             onClick={() => setMobileFiltersOpen(true)}
-            aria-label="Abrir panel de filtros"
+            aria-label={
+              activeFiltersCount > 0
+                ? `Filtros ${activeFiltersCount} — abrir panel`
+                : "Abrir panel de filtros"
+            }
             aria-expanded={mobileFiltersOpen}
           >
-            <SlidersHorizontal size={16} />
+            <SlidersHorizontal size={16} aria-hidden="true" />
             <span>Filtros</span>
             {activeFiltersCount > 0 && (
-              <span className="mobile-filter-badge">{activeFiltersCount}</span>
+              <>
+                {" "}
+                <span className="mobile-filter-badge">{activeFiltersCount}</span>
+              </>
             )}
           </button>
         </div>
@@ -805,7 +812,7 @@ export function InstrumentLibrary(props: InstrumentLibraryProps) {
                       setSelectedSeccion("all");
                       setOpen(null);
                     }}
-                    aria-label="Quitar filtro de dimensión"
+                    aria-label={`Quitar filtro — Dimensión: ${activeAmbito?.secciones?.find((s) => s.id === selectedSeccion)?.titulo || selectedSeccion}`}
                   >
                     <span>
                       Dimensión: {activeAmbito?.secciones?.find((s) => s.id === selectedSeccion)?.titulo || selectedSeccion}
@@ -837,7 +844,7 @@ export function InstrumentLibrary(props: InstrumentLibraryProps) {
                       setSelectedLibre(false);
                       setOpen(null);
                     }}
-                    aria-label="Quitar filtro de sólo uso libre"
+                    aria-label="Quitar filtro: Solo uso libre"
                   >
                     <span>Solo uso libre</span>
                     <X size={13} />
@@ -854,7 +861,7 @@ export function InstrumentLibrary(props: InstrumentLibraryProps) {
                       setSelectedAxis("all");
                       setOpen(null);
                     }}
-                    aria-label={`Quitar filtro de eje ${AXIS_MAP[selectedAxis]?.name}`}
+                    aria-label={`Quitar filtro: ${AXIS_MAP[selectedAxis]?.label}: ${AXIS_MAP[selectedAxis]?.name}`}
                   >
                     <span>{AXIS_MAP[selectedAxis]?.label}: {AXIS_MAP[selectedAxis]?.name}</span>
                     <X size={13} />
@@ -899,7 +906,7 @@ export function InstrumentLibrary(props: InstrumentLibraryProps) {
                       setSelectedFuncion("all");
                       setOpen(null);
                     }}
-                    aria-label={`Quitar filtro de función clínica ${selectedFuncion}`}
+                    aria-label={`Quitar filtro: Función: ${selectedFuncion}`}
                   >
                     <span>Función: {selectedFuncion}</span>
                     <X size={13} />
@@ -929,7 +936,7 @@ export function InstrumentLibrary(props: InstrumentLibraryProps) {
                       setSelectedLibre(false);
                       setOpen(null);
                     }}
-                    aria-label="Quitar filtro de sólo uso libre"
+                    aria-label="Quitar filtro: Solo uso libre"
                   >
                     <span>Solo uso libre</span>
                     <X size={13} />

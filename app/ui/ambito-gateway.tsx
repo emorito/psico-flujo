@@ -14,22 +14,28 @@ import {
   ArrowLeft
 } from "lucide-react";
 import ambitosData from "../../data/ambitos.json";
+import { catalog } from "./instrument-library";
 
 interface AmbitoGatewayProps {
   currentAmbito: string;
   instrumentCount?: number;
 }
 
+function getAmbitoCount(id: string): number {
+  if (id === "all") return catalog.length;
+  return catalog.filter((item) => item.ambitos?.includes(id)).length;
+}
+
 const AMBITO_LINKS = [
-  { id: "all", href: "/", label: "General · Multieje", short: "General", count: 275, icon: LayoutGrid },
-  { id: "clinico", href: "/clinico", label: "Clínica y Psicoterapia", short: "Clínica", count: 233, icon: Stethoscope },
-  { id: "educativo", href: "/educativa", label: "Psicología Educativa", short: "Educativa", count: 81, icon: GraduationCap },
-  { id: "vocacional", href: "/vocacional", label: "Orientación Vocacional", short: "Vocacional", count: 21, icon: Compass },
-  { id: "salud", href: "/salud", label: "Salud y Neuropsicología", short: "Salud", count: 78, icon: Activity },
-  { id: "laboral", href: "/laboral", label: "Laboral y Organizacional", short: "Laboral", count: 42, icon: Briefcase },
-  { id: "juridico", href: "/forense", label: "Jurídica y Forense", short: "Forense", count: 37, icon: Scale },
-  { id: "deporte", href: "/deporte", label: "Deporte y Rendimiento", short: "Deporte", count: 9, icon: Trophy },
-  { id: "cultural", href: "/cultural", label: "Cultural y Comunitaria", short: "Cultural", count: 9, icon: Globe2 },
+  { id: "all", href: "/", label: "General · Multieje", short: "General", count: getAmbitoCount("all"), icon: LayoutGrid },
+  { id: "clinico", href: "/clinico", label: "Clínica y Psicoterapia", short: "Clínica", count: getAmbitoCount("clinico"), icon: Stethoscope },
+  { id: "educativo", href: "/educativa", label: "Psicología Educativa", short: "Educativa", count: getAmbitoCount("educativo"), icon: GraduationCap },
+  { id: "vocacional", href: "/vocacional", label: "Orientación Vocacional", short: "Vocacional", count: getAmbitoCount("vocacional"), icon: Compass },
+  { id: "salud", href: "/salud", label: "Salud y Neuropsicología", short: "Salud", count: getAmbitoCount("salud"), icon: Activity },
+  { id: "laboral", href: "/laboral", label: "Laboral y Organizacional", short: "Laboral", count: getAmbitoCount("laboral"), icon: Briefcase },
+  { id: "juridico", href: "/forense", label: "Jurídica y Forense", short: "Forense", count: getAmbitoCount("juridico"), icon: Scale },
+  { id: "deporte", href: "/deporte", label: "Deporte y Rendimiento", short: "Deporte", count: getAmbitoCount("deporte"), icon: Trophy },
+  { id: "cultural", href: "/cultural", label: "Cultural y Comunitaria", short: "Cultural", count: getAmbitoCount("cultural"), icon: Globe2 },
 ];
 
 export function AmbitoGateway({ currentAmbito }: AmbitoGatewayProps) {
@@ -52,8 +58,8 @@ export function AmbitoGateway({ currentAmbito }: AmbitoGatewayProps) {
             </span>
           </div>
 
-          <Link href="/" className="gateway-return-btn" aria-label="Volver a la vista general multieje">
-            <ArrowLeft size={16} />
+          <Link href="/" className="gateway-return-btn">
+            <ArrowLeft size={16} aria-hidden="true" />
             <span>Volver a la Vista General (6 Ejes)</span>
           </Link>
         </div>

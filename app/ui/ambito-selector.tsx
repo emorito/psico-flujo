@@ -185,11 +185,10 @@ export function AmbitoSelector({
                 onSelectAmbito("all");
                 if (onSelectSeccion) onSelectSeccion("all");
               }}
-              aria-label="Volver a la vista general por ejes"
               title="Volver a la vista general por ejes"
             >
               <span>Restablecer vista general</span>
-              <X size={15} />
+              <X size={15} aria-hidden="true" />
             </button>
           </div>
 

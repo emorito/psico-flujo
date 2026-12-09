@@ -406,7 +406,6 @@ export function GuiaOrientacion({
                   onChange={(e) => setTextoLibre(e.target.value)}
                   placeholder="ej. no duerme, pánico, memoria de trabajo, impulsividad..."
                   className="guia-free-input"
-                  aria-label="Buscar por palabras libres en el asistente"
                 />
                 {textoLibre && (
                   <button

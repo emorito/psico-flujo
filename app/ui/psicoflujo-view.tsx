@@ -254,7 +254,15 @@ export function PsicoflujoView({ initialAmbito = "all" }: PsicoflujoViewProps) {
 
       {/* Encabezado: marca + "Instrumentos" (#biblioteca) + "Acerca de" (#acerca) */}
       <header className={`site-header ${scrolled ? "scrolled" : ""}`}>
-        <Link className="brand" href="/" aria-label="Psico Flujo, inicio">
+        <Link
+          className="brand"
+          href="/"
+          aria-label={
+            isCustomAmbito && activeAmbitoData
+              ? `psico·flujo ${activeAmbitoData.nombre_corto} — inicio`
+              : "psico·flujo — inicio"
+          }
+        >
           <span className="brand-symbol" aria-hidden="true">
             <i />
             <i />
@@ -262,7 +270,10 @@ export function PsicoflujoView({ initialAmbito = "all" }: PsicoflujoViewProps) {
           </span>
           <span>psico<span>·</span>flujo</span>
           {isCustomAmbito && activeAmbitoData && (
-            <span className="brand-ambito-pill">{activeAmbitoData.nombre_corto}</span>
+            <>
+              {" "}
+              <span className="brand-ambito-pill">{activeAmbitoData.nombre_corto}</span>
+            </>
           )}
         </Link>
         <nav aria-label="Navegación principal">
@@ -328,14 +339,13 @@ export function PsicoflujoView({ initialAmbito = "all" }: PsicoflujoViewProps) {
                   href="#biblioteca"
                   className="hero-search-results-btn"
                   onClick={handleHeroSearchSubmit}
-                  aria-label={`Ver resultados de búsqueda (${heroSearchCount ?? 0} resultados)`}
                 >
                   <span>
                     {heroSearchCount === 0
                       ? `Sin resultados para “${query.trim()}” — Ver biblioteca`
                       : `Ver ${heroSearchCount} ${heroSearchCount === 1 ? "resultado" : "resultados"}`}
                   </span>
-                  <ArrowDown size={14} />
+                  <ArrowDown size={14} aria-hidden="true" />
                 </a>
               </div>
             )}
@@ -429,7 +439,7 @@ export function PsicoflujoView({ initialAmbito = "all" }: PsicoflujoViewProps) {
 
       {/* Pie con mención académica y versión */}
       <footer className="site-footer">
-        <Link className="brand footer-brand" href="/" aria-label="Inicio">
+        <Link className="brand footer-brand" href="/" aria-label="psico·flujo — inicio">
           <span className="brand-symbol" aria-hidden="true"><i /><i /><i /></span>
           <span>psico<span>·</span>flujo</span>
         </Link>

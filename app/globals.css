@@ -992,8 +992,8 @@ nav {
   font-weight: 750;
 }
 .theme-tag.active small {
-  background: rgba(255, 255, 255, 0.25);
-  color: white;
+  background: rgba(0, 0, 0, 0.22);
+  color: #ffffff;
 }
 .theme-toggle-container {
   display: none;
@@ -1198,7 +1198,7 @@ nav {
 }
 .row-number {
   font: 600 12px/1 monospace;
-  color: #78788c;
+  color: #686878;
 }
 .code-badge {
   justify-self: start;
@@ -3072,8 +3072,8 @@ nav {
   font-weight: 800;
   padding: 1px 6px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.18);
-  color: white;
+  background: rgba(0, 0, 0, 0.22);
+  color: #ffffff;
   flex-shrink: 0;
 }
 
