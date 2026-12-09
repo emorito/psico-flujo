@@ -2,6 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer-core');
+const TOTAL_CATALOGO = require(path.join(__dirname, '..', 'data', 'catalog.json')).length;
 
 const outDir = path.join(process.cwd(), 'out');
 const mimeTypes = {
@@ -54,8 +55,8 @@ server.listen(PORT, async () => {
 
     const totalSummaryText = await page.$eval('.catalog-summary span:first-child', el => el.innerText.trim());
     console.log(`  - Resumen catálogo: "${totalSummaryText}"`);
-    if (!totalSummaryText.includes('275')) {
-      throw new Error(`Se esperaban 275 instrumentos en vista general, pero se obtuvo: ${totalSummaryText}`);
+    if (!totalSummaryText.includes(String(TOTAL_CATALOGO))) {
+      throw new Error(`Se esperaban ${TOTAL_CATALOGO} instrumentos en vista general, pero se obtuvo: ${totalSummaryText}`);
     }
 
     // Verificar presencia de los 6 ejes canónicos
@@ -231,8 +232,8 @@ server.listen(PORT, async () => {
     console.log(`  - URL tras clic en retorno: ${currentUrl}`);
     const generalSummary = await page.$eval('.catalog-summary span:first-child', el => el.innerText.trim());
     console.log(`  - Resumen catálogo tras retorno: "${generalSummary}"`);
-    if (!generalSummary.includes('275')) {
-      throw new Error(`Se esperaban 275 instrumentos tras volver a general, obtenidos: ${generalSummary}`);
+    if (!generalSummary.includes(String(TOTAL_CATALOGO))) {
+      throw new Error(`Se esperaban ${TOTAL_CATALOGO} instrumentos tras volver a general, obtenidos: ${generalSummary}`);
     }
 
     // Comprobar que en Vista General la nube de 40 temas SÍ está presente
@@ -240,7 +241,7 @@ server.listen(PORT, async () => {
     if (!generalThemeSection) {
       throw new Error(`La nube de temas clínicos debe estar presente en la vista general.`);
     }
-    console.log(`  ✓ [OK] Vista general canónica 100% íntegra (275 instrumentos, 6 ejes y 40 temas clínicos).`);
+    console.log(`  ✓ [OK] Vista general canónica 100% íntegra (${TOTAL_CATALOGO} instrumentos, 6 ejes y 40 temas clínicos).`);
 
     console.log('\n================================================================');
     console.log('TODAS LAS PRUEBAS DE ÁMBITOS Y SECCIONES SE SUPERARON CON ÉXITO!');

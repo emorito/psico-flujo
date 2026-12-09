@@ -128,10 +128,10 @@ async function runAllTests() {
   console.log('1. Verificando reglas de conteo y referencias:');
 
   const countNinez = contarDirecto({ edad: 'niños' });
-  assertTest(countNinez === 24, `Conteo de niñez coincide con referencia: ${countNinez} (esperado: 24)`);
+  assertTest(countNinez === 25, `Conteo de niñez coincide con referencia: ${countNinez} (esperado: 25)`);
 
   const countNinezCog = contarDirecto({ edad: 'niños', eje: 5 });
-  assertTest(countNinezCog === 11, `Conteo de niñez + funcionamiento cognitivo (Eje V) = ${countNinezCog} (esperado: 11)`);
+  assertTest(countNinezCog === 12, `Conteo de niñez + funcionamiento cognitivo (Eje V) = ${countNinezCog} (esperado: 12)`);
 
   const countAdolEje1 = contarDirecto({ edad: 'adolescentes', eje: 1 });
   assertTest(countAdolEje1 === 41, `Conteo de adolescencia + Eje I = ${countAdolEje1} (esperado: 41)`);
@@ -210,7 +210,7 @@ async function runAllTests() {
       const found = btns.find(b => b.innerText.includes('Niñez'));
       return found ? found.innerText : null;
     });
-    assertTest(btnNinezText && btnNinezText.includes('24'), `Botón Niñez muestra el conteo correcto: 24`);
+    assertTest(btnNinezText && btnNinezText.includes('25'), `Botón Niñez muestra el conteo correcto: 25`);
 
     // C. Deep link: abrir URL con filtros reproduce el estado exacto
     console.log('   - Comprobando enlace profundo (?guia=1&edad=niños&eje=5)...');
@@ -220,7 +220,7 @@ async function runAllTests() {
     // Verificar que el botón "Ver N instrumentos" muestra 11
     const btnVer = await page.waitForSelector('.guia-btn-ver-instrumentos');
     const textVer = await page.evaluate(el => el.innerText, btnVer);
-    assertTest(textVer.includes('11'), `Enlace profundo muestra "Ver 11 instrumentos" (esperado: 11)`);
+    assertTest(textVer.includes('12'), `Enlace profundo muestra "Ver 12 instrumentos" (esperado: 12)`);
 
     // Verificar chips activos
     const chipTexts = await page.$$eval('.guia-chip span:first-child', els => els.map(e => e.innerText));

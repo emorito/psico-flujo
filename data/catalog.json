@@ -13477,5 +13477,137 @@
     "nivel_uso": "cribado",
     "cualificacion": "libre",
     "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "chexi_new",
+    "eje": "Eje V",
+    "eje_num": 5,
+    "sigla": "CHEXI",
+    "nombre": "Inventario de Funcionamiento Ejecutivo Infantil (CHEXI)",
+    "constructo": "Funciones ejecutivas (memoria de trabajo e inhibición)",
+    "temas": [
+      "Funciones ejecutivas"
+    ],
+    "sinonimos": [
+      "control de la atención",
+      "planificación",
+      "organización",
+      "memoria de trabajo",
+      "resolución de problemas",
+      "inhibición",
+      "flexibilidad cognitiva"
+    ],
+    "resumen": "",
+    "poblacion": "Niños (3 a 12 años; validación preescolar 3 a 6 años)",
+    "franjas": [
+      "niños",
+      "adolescentes"
+    ],
+    "acceso": "Sí (Descarga en chexi.se; artículo CC BY-NC 4.0 sin ítems)",
+    "descargable": false,
+    "protocolo_estado": "restringido_licencia",
+    "protocolo_etiqueta": "Protocolo con derechos reservados",
+    "fuente_url": "",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Funciones ejecutivas (memoria de trabajo e inhibición)",
+    "use": "Niños (3 a 12 años; validación preescolar 3 a 6 años)",
+    "ambitos": [
+      "clinico"
+    ],
+    "rol_en_ambito": [
+      "clinico:general"
+    ],
+    "secciones": {},
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "dufss_new",
+    "eje": "Eje IV",
+    "eje_num": 4,
+    "sigla": "DUFSS",
+    "nombre": "Cuestionario de Apoyo Social Funcional Duke-UNC (DUFSS)",
+    "constructo": "Apoyo social funcional percibido (confidencial y afectivo)",
+    "temas": [
+      "Apoyo social y familia"
+    ],
+    "sinonimos": [
+      "red de apoyo",
+      "funcionamiento familiar",
+      "dinámica de pareja"
+    ],
+    "resumen": "",
+    "poblacion": "Adultos y adultos mayores (60 años o más)",
+    "franjas": [
+      "adultos",
+      "mayores"
+    ],
+    "acceso": "No (Artículo SESPAS / Elsevier sin protocolo completo)",
+    "descargable": false,
+    "protocolo_estado": "restringido_licencia",
+    "protocolo_etiqueta": "Protocolo con derechos reservados",
+    "fuente_url": "",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Apoyo social funcional percibido (confidencial y afectivo)",
+    "use": "Adultos y adultos mayores (60 años o más)",
+    "ambitos": [
+      "clinico"
+    ],
+    "rol_en_ambito": [
+      "clinico:general"
+    ],
+    "secciones": {},
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "este-ii_new",
+    "eje": "Eje II",
+    "eje_num": 2,
+    "sigla": "ESTE-II",
+    "nombre": "Escala de Soledad Social ESTE II (ESTE-II)",
+    "constructo": "Soledad social y participación comunitaria en mayores",
+    "temas": [
+      "Apoyo social y familia"
+    ],
+    "sinonimos": [
+      "red de apoyo",
+      "funcionamiento familiar",
+      "dinámica de pareja"
+    ],
+    "resumen": "",
+    "poblacion": "Personas mayores (60 años o más)",
+    "franjas": [
+      "mayores"
+    ],
+    "acceso": "No (Licencia por verificar; Universidad de Granada / IMSERSO)",
+    "descargable": false,
+    "protocolo_estado": "restringido_licencia",
+    "protocolo_etiqueta": "Protocolo con derechos reservados",
+    "fuente_url": "",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Soledad social y participación comunitaria en mayores",
+    "use": "Personas mayores (60 años o más)",
+    "ambitos": [
+      "clinico"
+    ],
+    "rol_en_ambito": [
+      "clinico:general"
+    ],
+    "secciones": {},
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
   }
 ]

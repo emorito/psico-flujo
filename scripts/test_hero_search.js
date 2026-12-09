@@ -2,6 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer-core');
+const TOTAL_CATALOGO = require(path.join(__dirname, '..', 'data', 'catalog.json')).length;
 
 const outDir = path.join(process.cwd(), 'out');
 const server = http.createServer((req, res) => {
@@ -85,8 +86,8 @@ server.listen(3459, async () => {
 
     const resetSummary = await page.$eval('.catalog-summary span:first-child', el => el.innerText.trim());
     console.log('✓ [OK] Catalog summary after clear:', resetSummary);
-    if (!resetSummary.startsWith('275')) {
-      throw new Error('Catalog did not reset to 275 instruments: ' + resetSummary);
+    if (!resetSummary.startsWith(String(TOTAL_CATALOGO))) {
+      throw new Error(`Catalog did not reset to ${TOTAL_CATALOGO} instruments: ` + resetSummary);
     }
 
     // Test typing in hero search with accent insensitive query
