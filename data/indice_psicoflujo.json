@@ -6085,6 +6085,63 @@
         "adultos"
       ],
       "protocolo": "disponible"
+    },
+    {
+      "id": "chexi_new",
+      "eje": 5,
+      "sigla": "CHEXI",
+      "alias": [
+        "CHEXI-Es"
+      ],
+      "nombre": "Inventario de Funcionamiento Ejecutivo Infantil",
+      "en": "Childhood Executive Functioning Inventory",
+      "constructo": "Funciones ejecutivas (memoria de trabajo e inhibición)",
+      "tema": "funciones_ejecutivas",
+      "sec": [],
+      "fuente": "informante",
+      "franjas": [
+        "niños",
+        "adolescentes"
+      ],
+      "protocolo": "referido"
+    },
+    {
+      "id": "dufss_new",
+      "eje": 4,
+      "sigla": "DUFSS",
+      "alias": [
+        "Duke-UNC",
+        "DUFSS-11"
+      ],
+      "nombre": "Cuestionario de Apoyo Social Funcional Duke-UNC",
+      "en": "Duke-UNC Functional Social Support Questionnaire",
+      "constructo": "Apoyo social funcional percibido (confidencial y afectivo)",
+      "tema": "apoyo_social_y_familia",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "adultos",
+        "mayores"
+      ],
+      "protocolo": "referido"
+    },
+    {
+      "id": "este-ii_new",
+      "eje": 2,
+      "sigla": "ESTE-II",
+      "alias": [
+        "ESTE II"
+      ],
+      "nombre": "Escala de Soledad Social ESTE II",
+      "en": "",
+      "constructo": "Soledad social y participación comunitaria en mayores",
+      "tema": "apoyo_social_y_familia",
+      "sec": [],
+      "fuente": "autoinforme / entrevista del evaluador",
+      "franjas": [
+        "mayores"
+      ],
+      "protocolo": "referido"
     }
   ],
   "pruebas": [
