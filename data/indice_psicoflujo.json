@@ -6142,6 +6142,82 @@
         "mayores"
       ],
       "protocolo": "referido"
+    },
+    {
+      "id": "cbi_new",
+      "eje": 4,
+      "sigla": "CBI",
+      "alias": [
+        "Copenhagen",
+        "CBI-Es"
+      ],
+      "nombre": "Inventario de Burnout de Copenhague",
+      "en": "Copenhagen Burnout Inventory",
+      "constructo": "Burnout personal, laboral y relacionado con clientes",
+      "tema": "desempeno_laboral_y_burnout",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "adultos"
+      ],
+      "protocolo": "disponible"
+    },
+    {
+      "id": "lsns-6_new",
+      "eje": 4,
+      "sigla": "LSNS-6",
+      "alias": [
+        "Lubben-6",
+        "Lubben"
+      ],
+      "nombre": "Escala de Red de Apoyo Social de Lubben-6",
+      "en": "Lubben Social Network Scale-6",
+      "constructo": "Red social y riesgo de aislamiento social en personas mayores",
+      "tema": "apoyo_social_y_familia",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "mayores"
+      ],
+      "protocolo": "disponible"
+    },
+    {
+      "id": "iri_new",
+      "eje": 2,
+      "sigla": "IRI",
+      "alias": [
+        "Davis"
+      ],
+      "nombre": "Índice de Reactividad Interpersonal",
+      "en": "Interpersonal Reactivity Index",
+      "constructo": "Empatía disposicional (cognitiva y afectiva)",
+      "tema": "cognicion_social",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "adolescentes",
+        "adultos"
+      ],
+      "protocolo": "disponible"
+    },
+    {
+      "id": "kidmed_new",
+      "eje": 6,
+      "sigla": "KIDMED",
+      "alias": [
+        "dieta mediterránea"
+      ],
+      "nombre": "Test KIDMED de adherencia a la dieta mediterránea",
+      "en": "Mediterranean Diet Quality Index for children and adolescents",
+      "constructo": "Adherencia a la dieta mediterránea y hábitos alimentarios",
+      "tema": "alfabetizacion_y_conductas_de_salud",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "niños",
+        "adolescentes"
+      ],
+      "protocolo": "disponible"
     }
   ],
   "pruebas": [

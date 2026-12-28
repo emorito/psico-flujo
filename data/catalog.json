@@ -13609,5 +13609,202 @@
     "nivel_uso": "cribado",
     "cualificacion": "libre",
     "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "cbi_new",
+    "eje": "Eje IV",
+    "eje_num": 4,
+    "sigla": "CBI",
+    "nombre": "Inventario de Burnout de Copenhague (CBI)",
+    "constructo": "Burnout personal, laboral y relacionado con clientes",
+    "temas": [
+      "Desempeño laboral y burnout"
+    ],
+    "sinonimos": [
+      "agotamiento laboral",
+      "engagement",
+      "estrés laboral"
+    ],
+    "resumen": "",
+    "poblacion": "Personas trabajadoras adultas",
+    "franjas": [
+      "adultos"
+    ],
+    "acceso": "Sí (dominio público)",
+    "descargable": true,
+    "protocolo_estado": "CBI_protocolo.pdf",
+    "protocolo_etiqueta": "",
+    "fuente_url": "",
+    "archivos": [
+      "Ficha_Tecnica.pdf",
+      "Protocolo.pdf"
+    ],
+    "description": "Burnout personal, laboral y relacionado con clientes",
+    "use": "Personas trabajadoras adultas",
+    "ambitos": [
+      "laboral"
+    ],
+    "rol_en_ambito": [
+      "laboral:clima_desgaste"
+    ],
+    "secciones": {
+      "laboral": "estres_desgaste_laboral"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "lsns-6_new",
+    "eje": "Eje IV",
+    "eje_num": 4,
+    "sigla": "LSNS-6",
+    "nombre": "Escala de Red de Apoyo Social de Lubben-6 (LSNS-6)",
+    "constructo": "Red social y riesgo de aislamiento social en personas mayores",
+    "temas": [
+      "Apoyo social y familia"
+    ],
+    "sinonimos": [
+      "red de apoyo",
+      "funcionamiento familiar",
+      "dinámica de pareja"
+    ],
+    "resumen": "",
+    "poblacion": "Personas mayores (60 años o más)",
+    "franjas": [
+      "mayores"
+    ],
+    "acceso": "Sí (uso libre)",
+    "descargable": true,
+    "protocolo_estado": "LSNS-6_protocolo.pdf",
+    "protocolo_etiqueta": "",
+    "fuente_url": "",
+    "archivos": [
+      "Ficha_Tecnica.pdf",
+      "Protocolo.pdf"
+    ],
+    "description": "Red social y riesgo de aislamiento social en personas mayores",
+    "use": "Personas mayores (60 años o más)",
+    "ambitos": [
+      "cultural",
+      "salud",
+      "clinico"
+    ],
+    "rol_en_ambito": [
+      "cultural:identidad_y_comunidad",
+      "salud:impacto_medico",
+      "clinico:evaluacion_procesos"
+    ],
+    "secciones": {
+      "cultural": "capital_social_comunidad",
+      "salud": "adhesion_afrontamiento_medico",
+      "clinico": "personalidad_recursos"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "iri_new",
+    "eje": "Eje II",
+    "eje_num": 2,
+    "sigla": "IRI",
+    "nombre": "Índice de Reactividad Interpersonal (IRI)",
+    "constructo": "Empatía disposicional (cognitiva y afectiva)",
+    "temas": [
+      "Cognición social"
+    ],
+    "sinonimos": [
+      "Social cognition",
+      "Cognición social",
+      "Procesamiento social",
+      "Interacción social",
+      "Comunicación social",
+      "Atención social"
+    ],
+    "resumen": "",
+    "poblacion": "Adolescentes (13 a 18 años) y adultos",
+    "franjas": [
+      "adolescentes",
+      "adultos"
+    ],
+    "acceso": "Sí (uso libre)",
+    "descargable": true,
+    "protocolo_estado": "IRI_protocolo.pdf",
+    "protocolo_etiqueta": "",
+    "fuente_url": "",
+    "archivos": [
+      "Ficha_Tecnica.pdf",
+      "Protocolo.pdf"
+    ],
+    "description": "Empatía disposicional (cognitiva y afectiva)",
+    "use": "Adolescentes (13 a 18 años) y adultos",
+    "ambitos": [
+      "clinico",
+      "educativo"
+    ],
+    "rol_en_ambito": [
+      "clinico:evaluacion_procesos",
+      "educativo:cribado_socioemocional"
+    ],
+    "secciones": {
+      "clinico": "personalidad_recursos",
+      "educativo": "dificultades_emocionales_conducta"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "kidmed_new",
+    "eje": "Eje VI",
+    "eje_num": 6,
+    "sigla": "KIDMED",
+    "nombre": "Test KIDMED de adherencia a la dieta mediterránea",
+    "constructo": "Adherencia a la dieta mediterránea y hábitos alimentarios",
+    "temas": [
+      "Alfabetización y conductas de salud"
+    ],
+    "sinonimos": [
+      "adherencia terapéutica",
+      "conductas de salud",
+      "autocuidado"
+    ],
+    "resumen": "",
+    "poblacion": "Niños y adolescentes escolarizados",
+    "franjas": [
+      "niños",
+      "adolescentes"
+    ],
+    "acceso": "Sí (libre uso; CC BY-NC-SA)",
+    "descargable": true,
+    "protocolo_estado": "KIDMED_protocolo.pdf",
+    "protocolo_etiqueta": "",
+    "fuente_url": "",
+    "archivos": [
+      "Ficha_Tecnica.pdf",
+      "Protocolo.pdf"
+    ],
+    "description": "Adherencia a la dieta mediterránea y hábitos alimentarios",
+    "use": "Niños y adolescentes escolarizados",
+    "ambitos": [
+      "salud",
+      "deporte"
+    ],
+    "rol_en_ambito": [
+      "salud:impacto_medico",
+      "deporte:rendimiento_y_habitos"
+    ],
+    "secciones": {
+      "salud": "adhesion_afrontamiento_medico",
+      "deporte": "fatiga_recuperacion_habitos"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
   }
 ]
