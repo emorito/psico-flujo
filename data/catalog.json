@@ -13806,5 +13806,215 @@
     "nivel_uso": "cribado",
     "cualificacion": "libre",
     "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "fab-e_new",
+    "eje": "Eje V",
+    "eje_num": 5,
+    "sigla": "FAB-E",
+    "nombre": "Batería de Evaluación Frontal (FAB-E)",
+    "constructo": "Funciones ejecutivas frontales (cribado)",
+    "temas": [
+      "Funciones ejecutivas"
+    ],
+    "sinonimos": [
+      "control de la atención",
+      "planificación",
+      "organización",
+      "memoria de trabajo",
+      "resolución de problemas",
+      "inhibición",
+      "flexibilidad cognitiva"
+    ],
+    "resumen": "",
+    "poblacion": "Adultos y adultos mayores (50 años o más; validación en Parkinson)",
+    "franjas": [
+      "adultos",
+      "mayores"
+    ],
+    "acceso": "Sí (artículo CC BY 4.0 sin consignas)",
+    "descargable": false,
+    "protocolo_estado": "pendiente",
+    "protocolo_etiqueta": "Protocolo en verificación",
+    "fuente_url": "https://doi.org/10.1371/journal.pone.0207698",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Funciones ejecutivas frontales (cribado)",
+    "use": "Adultos y adultos mayores (50 años o más; validación en Parkinson)",
+    "ambitos": [
+      "salud",
+      "clinico",
+      "juridico"
+    ],
+    "rol_en_ambito": [
+      "salud:perfil_neuropsicologico",
+      "clinico:evaluacion_procesos",
+      "juridico:capacidad_civil"
+    ],
+    "secciones": {
+      "salud": "deterioro_cognitivo_neuropsicologia",
+      "clinico": "sintomas_ansiedad_animo",
+      "juridico": "capacidad_cognitiva_competencia"
+    },
+    "metodo": "prueba_ejecucion",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "teq_new",
+    "eje": "Eje II",
+    "eje_num": 2,
+    "sigla": "TEQ",
+    "nombre": "Cuestionario de Empatía de Toronto (TEQ)",
+    "constructo": "Empatía emocional (respuesta empática)",
+    "temas": [
+      "Cognición social"
+    ],
+    "sinonimos": [
+      "Social cognition",
+      "Cognición social",
+      "Procesamiento social",
+      "Interacción social",
+      "Comunicación social",
+      "Atención social"
+    ],
+    "resumen": "",
+    "poblacion": "Adultos (18 a 77 años)",
+    "franjas": [
+      "adultos",
+      "mayores"
+    ],
+    "acceso": "No verificado (ítems publicados; licencia por verificar)",
+    "descargable": false,
+    "protocolo_estado": "pendiente",
+    "protocolo_etiqueta": "Protocolo en verificación",
+    "fuente_url": "https://doi.org/10.55414/ap.v41i1.955",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Empatía emocional (respuesta empática)",
+    "use": "Adultos (18 a 77 años)",
+    "ambitos": [
+      "clinico",
+      "educativo"
+    ],
+    "rol_en_ambito": [
+      "clinico:evaluacion_procesos",
+      "educativo:cribado_socioemocional"
+    ],
+    "secciones": {
+      "clinico": "personalidad_recursos",
+      "educativo": "dificultades_emocionales_conducta"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "medas_new",
+    "eje": "Eje VI",
+    "eje_num": 6,
+    "sigla": "MEDAS",
+    "nombre": "Cuestionario de Adherencia a la Dieta Mediterránea de 14 puntos (MEDAS)",
+    "constructo": "Adherencia a la dieta mediterránea en adultos",
+    "temas": [
+      "Alfabetización y conductas de salud"
+    ],
+    "sinonimos": [
+      "adherencia terapéutica",
+      "conductas de salud",
+      "autocuidado"
+    ],
+    "resumen": "",
+    "poblacion": "Adultos y adultos mayores (55 a 80 años en la validación)",
+    "franjas": [
+      "adultos",
+      "mayores"
+    ],
+    "acceso": "No verificado (formulario PREDIMED)",
+    "descargable": false,
+    "protocolo_estado": "pendiente",
+    "protocolo_etiqueta": "Protocolo en verificación",
+    "fuente_url": "https://doi.org/10.3945/jn.110.135566",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Adherencia a la dieta mediterránea en adultos",
+    "use": "Adultos y adultos mayores (55 a 80 años en la validación)",
+    "ambitos": [
+      "salud",
+      "deporte"
+    ],
+    "rol_en_ambito": [
+      "salud:impacto_medico",
+      "deporte:rendimiento_y_habitos"
+    ],
+    "secciones": {
+      "salud": "adhesion_afrontamiento_medico",
+      "deporte": "fatiga_recuperacion_habitos"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "fototest_new",
+    "eje": "Eje V",
+    "eje_num": 5,
+    "sigla": "Fototest",
+    "nombre": "Fototest (Test de las Fotos)",
+    "constructo": "Cribado cognitivo breve (memoria, lenguaje y funciones ejecutivas)",
+    "temas": [
+      "Cribado cognitivo y demencias"
+    ],
+    "sinonimos": [
+      "Cognitive screening",
+      "Cribado cognitivo",
+      "Demencia",
+      "Alzheimer",
+      "Enfermedad de Alzheimer",
+      "Deterioro cognitivo",
+      "Evaluación cognitiva",
+      "Prueba cognitiva"
+    ],
+    "resumen": "",
+    "poblacion": "Adultos y adultos mayores (20 a 85 años; aplicable a personas analfabetas)",
+    "franjas": [
+      "adultos",
+      "mayores"
+    ],
+    "acceso": "No (material del autor en fototest.es)",
+    "descargable": false,
+    "protocolo_estado": "restringido_licencia",
+    "protocolo_etiqueta": "Protocolo con derechos reservados",
+    "fuente_url": "https://www.fototest.es",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Cribado cognitivo breve (memoria, lenguaje y funciones ejecutivas)",
+    "use": "Adultos y adultos mayores (20 a 85 años; aplicable a personas analfabetas)",
+    "ambitos": [
+      "salud",
+      "clinico",
+      "juridico"
+    ],
+    "rol_en_ambito": [
+      "salud:perfil_neuropsicologico",
+      "clinico:evaluacion_procesos",
+      "juridico:capacidad_civil"
+    ],
+    "secciones": {
+      "salud": "deterioro_cognitivo_neuropsicologia",
+      "clinico": "sintomas_ansiedad_animo",
+      "juridico": "capacidad_cognitiva_competencia"
+    },
+    "metodo": "prueba_ejecucion",
+    "nivel_uso": "cribado",
+    "cualificacion": "restringido",
+    "baremos_locales": "no verificado"
   }
 ]

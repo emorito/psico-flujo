@@ -6218,6 +6218,84 @@
         "adolescentes"
       ],
       "protocolo": "disponible"
+    },
+    {
+      "id": "fab-e_new",
+      "eje": 5,
+      "sigla": "FAB-E",
+      "alias": [
+        "FAB",
+        "Batería Frontal"
+      ],
+      "nombre": "Batería de Evaluación Frontal",
+      "en": "Frontal Assessment Battery",
+      "constructo": "Funciones ejecutivas frontales (cribado)",
+      "tema": "funciones_ejecutivas",
+      "sec": [],
+      "fuente": "prueba de ejecución",
+      "franjas": [
+        "adultos",
+        "mayores"
+      ],
+      "protocolo": "referido"
+    },
+    {
+      "id": "teq_new",
+      "eje": 2,
+      "sigla": "TEQ",
+      "alias": [
+        "Toronto"
+      ],
+      "nombre": "Cuestionario de Empatía de Toronto",
+      "en": "Toronto Empathy Questionnaire",
+      "constructo": "Empatía emocional (respuesta empática)",
+      "tema": "cognicion_social",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "adultos",
+        "mayores"
+      ],
+      "protocolo": "referido"
+    },
+    {
+      "id": "medas_new",
+      "eje": 6,
+      "sigla": "MEDAS",
+      "alias": [
+        "PREDIMED",
+        "MEDAS-14"
+      ],
+      "nombre": "Cuestionario de Adherencia a la Dieta Mediterránea de 14 puntos",
+      "en": "Mediterranean Diet Adherence Screener",
+      "constructo": "Adherencia a la dieta mediterránea en adultos",
+      "tema": "alfabetizacion_y_conductas_de_salud",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "adultos",
+        "mayores"
+      ],
+      "protocolo": "referido"
+    },
+    {
+      "id": "fototest_new",
+      "eje": 5,
+      "sigla": "Fototest",
+      "alias": [
+        "Test de las Fotos"
+      ],
+      "nombre": "Fototest (Test de las Fotos)",
+      "en": "Fototest",
+      "constructo": "Cribado cognitivo breve (memoria, lenguaje y funciones ejecutivas)",
+      "tema": "cribado_cognitivo_y_demencias",
+      "sec": [],
+      "fuente": "prueba de ejecución",
+      "franjas": [
+        "adultos",
+        "mayores"
+      ],
+      "protocolo": "referido"
     }
   ],
   "pruebas": [
