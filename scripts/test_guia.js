@@ -128,7 +128,7 @@ async function runAllTests() {
   console.log('1. Verificando reglas de conteo y referencias:');
 
   const countNinez = contarDirecto({ edad: 'niños' });
-  assertTest(countNinez === 26, `Conteo de niñez coincide con referencia: ${countNinez} (esperado: 26)`);
+  assertTest(countNinez === 29, `Conteo de niñez coincide con referencia: ${countNinez} (esperado: 29)`);
 
   const countNinezCog = contarDirecto({ edad: 'niños', eje: 5 });
   assertTest(countNinezCog === 12, `Conteo de niñez + funcionamiento cognitivo (Eje V) = ${countNinezCog} (esperado: 12)`);
@@ -136,14 +136,14 @@ async function runAllTests() {
   const countAdolEje1 = contarDirecto({ edad: 'adolescentes', eje: 1 });
   assertTest(countAdolEje1 === 41, `Conteo de adolescencia + Eje I = ${countAdolEje1} (esperado: 41)`);
 
-  // Niñez + salud y hábitos (Eje VI): desde el lote 2026-12-28 incluye el KIDMED (1 instrumento),
+  // Niñez + salud y hábitos (Eje VI): KIDMED (lote 2026-12-28), CSHQ-es, PAQ-C y CCESVA (12 a 18 años; lote 2027-01-01),
   // así que la opción debe aparecer con su conteo real.
   const countNinezSalud = contarDirecto({ edad: 'niños', eje: 6 });
-  assertTest(countNinezSalud === 1, `Conteo directo de niñez + salud y hábitos (Eje VI) = ${countNinezSalud} (esperado: 1)`);
+  assertTest(countNinezSalud === 4, `Conteo directo de niñez + salud y hábitos (Eje VI) = ${countNinezSalud} (esperado: 4)`);
 
   const opsAreaNinez = opcionesPaso('area', { edad: 'niños' });
   const opEje6 = opsAreaNinez.find(o => o.eje === 6);
-  assertTest(!!opEje6 && opEje6.conteo === 1, `Opción de salud y hábitos (Eje VI) presente para niñez con conteo 1`);
+  assertTest(!!opEje6 && opEje6.conteo === 4, `Opción de salud y hábitos (Eje VI) presente para niñez con conteo 4`);
 
   // Ninguna opción mostrada en ningún paso tiene conteo 0
   const pasosAProbar = ['edad', 'area', 'funcion', 'quien', 'libre'];
@@ -211,7 +211,7 @@ async function runAllTests() {
       const found = btns.find(b => b.innerText.includes('Niñez'));
       return found ? found.innerText : null;
     });
-    assertTest(btnNinezText && btnNinezText.includes('26'), `Botón Niñez muestra el conteo correcto: 26`);
+    assertTest(btnNinezText && btnNinezText.includes('29'), `Botón Niñez muestra el conteo correcto: 29`);
 
     // C. Deep link: abrir URL con filtros reproduce el estado exacto
     console.log('   - Comprobando enlace profundo (?guia=1&edad=niños&eje=5)...');

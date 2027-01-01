@@ -14016,5 +14016,313 @@
     "nivel_uso": "cribado",
     "cualificacion": "restringido",
     "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "cshq-es_new",
+    "eje": "Eje VI",
+    "eje_num": 6,
+    "sigla": "CSHQ-es",
+    "nombre": "Cuestionario de Hábitos de Sueño en Niños (CSHQ-es)",
+    "constructo": "Hábitos y problemas de sueño en la infancia",
+    "temas": [
+      "Sueño y ritmos circadianos"
+    ],
+    "sinonimos": [
+      "sueño",
+      "ritmos circadianos",
+      "horquillas",
+      "desajuste circadiano",
+      "insomnio",
+      "somnolencia diurna"
+    ],
+    "resumen": "",
+    "poblacion": "Niños de 2 a 10 años (informe de los padres)",
+    "franjas": [
+      "niños"
+    ],
+    "acceso": "Sí (CC BY-NC 4.0)",
+    "descargable": true,
+    "protocolo_estado": "CSHQ-es_protocolo.pdf",
+    "protocolo_etiqueta": "",
+    "fuente_url": "https://www.medigraphic.com/pdfs/revcubped/cup-2019/cup192k.pdf",
+    "archivos": [
+      "Ficha_Tecnica.pdf",
+      "Protocolo.pdf"
+    ],
+    "description": "Hábitos y problemas de sueño en la infancia",
+    "use": "Niños de 2 a 10 años (informe de los padres)",
+    "ambitos": [
+      "salud",
+      "clinico"
+    ],
+    "rol_en_ambito": [
+      "salud:impacto_medico",
+      "clinico:evaluacion_procesos"
+    ],
+    "secciones": {
+      "salud": "sueno_ritmos",
+      "clinico": "sintomas_ansiedad_animo"
+    },
+    "metodo": "informe_terceros",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "eaf_new",
+    "eje": "Eje VI",
+    "eje_num": 6,
+    "sigla": "EAF",
+    "nombre": "Escala de Autoeficacia para la Actividad Física (EAF)",
+    "constructo": "Autoeficacia para la actividad física",
+    "temas": [
+      "Alfabetización y conductas de salud"
+    ],
+    "sinonimos": [
+      "adherencia terapéutica",
+      "conductas de salud",
+      "autocuidado"
+    ],
+    "resumen": "",
+    "poblacion": "Adultos de 18 a 65 años",
+    "franjas": [
+      "adultos",
+      "mayores"
+    ],
+    "acceso": "Sí (revista de acceso abierto, Creative Commons)",
+    "descargable": true,
+    "protocolo_estado": "EAF_protocolo.pdf",
+    "protocolo_etiqueta": "",
+    "fuente_url": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1135-57272011000400009",
+    "archivos": [
+      "Ficha_Tecnica.pdf",
+      "Protocolo.pdf"
+    ],
+    "description": "Autoeficacia para la actividad física",
+    "use": "Adultos de 18 a 65 años",
+    "ambitos": [
+      "salud",
+      "deporte"
+    ],
+    "rol_en_ambito": [
+      "salud:impacto_medico",
+      "deporte:rendimiento_y_habitos"
+    ],
+    "secciones": {
+      "salud": "adhesion_afrontamiento_medico",
+      "deporte": "fatiga_recuperacion_habitos"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "ccesva_new",
+    "eje": "Eje VI",
+    "eje_num": 6,
+    "sigla": "CCESVA",
+    "nombre": "Cuestionario de Cribado de Estilos de Vida en Adolescentes (CCESVA)",
+    "constructo": "Estilos de vida y conductas de riesgo en adolescentes",
+    "temas": [
+      "Alfabetización y conductas de salud"
+    ],
+    "sinonimos": [
+      "adherencia terapéutica",
+      "conductas de salud",
+      "autocuidado"
+    ],
+    "resumen": "",
+    "poblacion": "Adolescentes de 12 a 18 años",
+    "franjas": [
+      "niños",
+      "adolescentes",
+      "adultos"
+    ],
+    "acceso": "Sí (CC BY-NC-ND 4.0)",
+    "descargable": true,
+    "protocolo_estado": "CCESVA_protocolo.pdf",
+    "protocolo_etiqueta": "",
+    "fuente_url": "https://doi.org/10.47197/retos.v68.114041",
+    "archivos": [
+      "Ficha_Tecnica.pdf",
+      "Protocolo.pdf"
+    ],
+    "description": "Estilos de vida y conductas de riesgo en adolescentes",
+    "use": "Adolescentes de 12 a 18 años",
+    "ambitos": [
+      "salud",
+      "deporte",
+      "educativo"
+    ],
+    "rol_en_ambito": [
+      "salud:impacto_medico",
+      "deporte:rendimiento_y_habitos",
+      "educativo:cribado_socioemocional"
+    ],
+    "secciones": {
+      "salud": "adhesion_afrontamiento_medico",
+      "deporte": "fatiga_recuperacion_habitos",
+      "educativo": "dificultades_emocionales_conducta"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "spmsq-ve_new",
+    "eje": "Eje V",
+    "eje_num": 5,
+    "sigla": "SPMSQ-VE",
+    "nombre": "Cuestionario de Pfeiffer, versión española (SPMSQ-VE)",
+    "constructo": "Cribado breve de deterioro cognitivo",
+    "temas": [
+      "Cribado cognitivo y demencias"
+    ],
+    "sinonimos": [
+      "Cognitive screening",
+      "Cribado cognitivo",
+      "Demencia",
+      "Alzheimer",
+      "Enfermedad de Alzheimer",
+      "Deterioro cognitivo",
+      "Evaluación cognitiva",
+      "Prueba cognitiva"
+    ],
+    "resumen": "",
+    "poblacion": "Personas de 65 años o más",
+    "franjas": [
+      "mayores"
+    ],
+    "acceso": "Sí (acceso libre, no comercializado)",
+    "descargable": true,
+    "protocolo_estado": "SPMSQ-VE_protocolo.pdf",
+    "protocolo_etiqueta": "",
+    "fuente_url": "https://www.cop.es/uploads/PDF/2023/SPMSQ-Informe-Final.pdf",
+    "archivos": [
+      "Ficha_Tecnica.pdf",
+      "Protocolo.pdf"
+    ],
+    "description": "Cribado breve de deterioro cognitivo",
+    "use": "Personas de 65 años o más",
+    "ambitos": [
+      "salud",
+      "clinico",
+      "juridico"
+    ],
+    "rol_en_ambito": [
+      "salud:perfil_neuropsicologico",
+      "clinico:evaluacion_procesos",
+      "juridico:capacidad_civil"
+    ],
+    "secciones": {
+      "salud": "deterioro_cognitivo_neuropsicologia",
+      "clinico": "sintomas_ansiedad_animo",
+      "juridico": "capacidad_cognitiva_competencia"
+    },
+    "metodo": "entrevista",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "frail-mx_new",
+    "eje": "Eje IV",
+    "eje_num": 4,
+    "sigla": "FRAIL-Mx",
+    "nombre": "Escala FRAIL de fragilidad, validación mexicana (FRAIL-Mx)",
+    "constructo": "Fragilidad en personas mayores",
+    "temas": [
+      "Funcionamiento y discapacidad"
+    ],
+    "sinonimos": [
+      "funcionalidad",
+      "discapacidad intelectual",
+      "discapacidad física",
+      "discapacidad psíquica",
+      "adaptabilidad",
+      "autonomía"
+    ],
+    "resumen": "",
+    "poblacion": "Personas de 60 años o más",
+    "franjas": [
+      "adultos",
+      "mayores"
+    ],
+    "acceso": "No verificado (sin formulario en español en la fuente)",
+    "descargable": false,
+    "protocolo_estado": "restringido_licencia",
+    "protocolo_etiqueta": "Protocolo con derechos reservados",
+    "fuente_url": "https://doi.org/10.1007/s40520-015-0497-y",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Fragilidad en personas mayores",
+    "use": "Personas de 60 años o más",
+    "ambitos": [
+      "clinico",
+      "salud"
+    ],
+    "rol_en_ambito": [
+      "clinico:evaluacion_procesos",
+      "salud:impacto_medico"
+    ],
+    "secciones": {
+      "clinico": "personalidad_recursos",
+      "salud": "adhesion_afrontamiento_medico"
+    },
+    "metodo": "entrevista",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
+  },
+  {
+    "family_id": "paq-c_new",
+    "eje": "Eje VI",
+    "eje_num": 6,
+    "sigla": "PAQ-C",
+    "nombre": "Cuestionario de Actividad Física para Niños (PAQ-C), versión española",
+    "constructo": "Actividad física en la infancia",
+    "temas": [
+      "Alfabetización y conductas de salud"
+    ],
+    "sinonimos": [
+      "adherencia terapéutica",
+      "conductas de salud",
+      "autocuidado"
+    ],
+    "resumen": "",
+    "poblacion": "Niños de 8 a 14 años",
+    "franjas": [
+      "niños",
+      "adolescentes"
+    ],
+    "acceso": "No verificado (licencia no declarada)",
+    "descargable": false,
+    "protocolo_estado": "restringido_licencia",
+    "protocolo_etiqueta": "Protocolo con derechos reservados",
+    "fuente_url": "https://doi.org/10.15366/rimcafd2017.65.008",
+    "archivos": [
+      "Ficha_Tecnica.pdf"
+    ],
+    "description": "Actividad física en la infancia",
+    "use": "Niños de 8 a 14 años",
+    "ambitos": [
+      "salud",
+      "deporte"
+    ],
+    "rol_en_ambito": [
+      "salud:impacto_medico",
+      "deporte:rendimiento_y_habitos"
+    ],
+    "secciones": {
+      "salud": "adhesion_afrontamiento_medico",
+      "deporte": "fatiga_recuperacion_habitos"
+    },
+    "metodo": "autoinforme",
+    "nivel_uso": "cribado",
+    "cualificacion": "libre",
+    "baremos_locales": "no verificado"
   }
 ]

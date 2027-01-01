@@ -99,14 +99,14 @@ server.listen(PORT, async () => {
     }
     console.log(`  ✓ [OK] .library-heading ("Encuentra el instrumento adecuado") ausente con éxito en portal educativo.`);
 
-    // Contar instrumentos en educativo (83)
+    // Contar instrumentos en educativo (84)
     const edSummaryText = await page.$eval('.catalog-summary span:first-child', el => el.innerText.trim());
     const edCount = parseInt(edSummaryText.split(' ')[0], 10);
     console.log(`  - Conteo instrumentos en educativo: ${edCount}`);
-    if (edCount !== 83) {
-      throw new Error(`Se esperaban 83 instrumentos en educativo, obtenidos: ${edCount}`);
+    if (edCount !== 84) {
+      throw new Error(`Se esperaban 84 instrumentos en educativo, obtenidos: ${edCount}`);
     }
-    console.log(`  ✓ [OK] Catálogo acotado estrictamente a 83 instrumentos educativos.`);
+    console.log(`  ✓ [OK] Catálogo acotado estrictamente a 84 instrumentos educativos.`);
 
     // Verificar AUSENCIA de ruido clínico (Cero nube de temas, cero selector de ejes, cero AmbitoSelector duplicado)
     const hasThemeSection = await page.$('.theme-section');
