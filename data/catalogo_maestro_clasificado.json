@@ -10501,7 +10501,8 @@
     "funcion_clinica_categoria": "Cribado / Triaje rápido",
     "poblacion": "Adultos de 18 a 65 años",
     "franjas_etarias": [
-      "adultos"
+      "adultos",
+      "mayores"
     ],
     "tiempo_administracion": "no localizado",
     "formato_respuesta": "Confianza de 0 (nada capaz) a 10 (muy capaz)",
@@ -10540,7 +10541,9 @@
     "funcion_clinica_categoria": "Cribado / Triaje rápido",
     "poblacion": "Adolescentes de 12 a 18 años",
     "franjas_etarias": [
-      "adolescentes"
+      "niños",
+      "adolescentes",
+      "adultos"
     ],
     "tiempo_administracion": "9 minutos de media",
     "formato_respuesta": "Likert de 5 puntos (totalmente en desacuerdo a totalmente de acuerdo)",
@@ -10616,6 +10619,7 @@
     "funcion_clinica_categoria": "Cribado / Triaje rápido",
     "poblacion": "Personas de 60 años o más",
     "franjas_etarias": [
+      "adultos",
       "mayores"
     ],
     "tiempo_administracion": "no localizado",

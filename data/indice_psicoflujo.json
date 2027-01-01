@@ -6331,7 +6331,8 @@
       "sec": [],
       "fuente": "autoinforme",
       "franjas": [
-        "adultos"
+        "adultos",
+        "mayores"
       ],
       "protocolo": "disponible"
     },
@@ -6350,7 +6351,9 @@
       "sec": [],
       "fuente": "autoinforme",
       "franjas": [
-        "adolescentes"
+        "niños",
+        "adolescentes",
+        "adultos"
       ],
       "protocolo": "disponible"
     },
@@ -6388,6 +6391,7 @@
       "sec": [],
       "fuente": "entrevista del evaluador",
       "franjas": [
+        "adultos",
         "mayores"
       ],
       "protocolo": "referido"

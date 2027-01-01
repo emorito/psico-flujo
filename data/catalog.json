@@ -14086,7 +14086,8 @@
     "resumen": "",
     "poblacion": "Adultos de 18 a 65 años",
     "franjas": [
-      "adultos"
+      "adultos",
+      "mayores"
     ],
     "acceso": "Sí (revista de acceso abierto, Creative Commons)",
     "descargable": true,
@@ -14134,7 +14135,9 @@
     "resumen": "",
     "poblacion": "Adolescentes de 12 a 18 años",
     "franjas": [
-      "adolescentes"
+      "niños",
+      "adolescentes",
+      "adultos"
     ],
     "acceso": "Sí (CC BY-NC-ND 4.0)",
     "descargable": true,
@@ -14244,6 +14247,7 @@
     "resumen": "",
     "poblacion": "Personas de 60 años o más",
     "franjas": [
+      "adultos",
       "mayores"
     ],
     "acceso": "No verificado (sin formulario en español en la fuente)",
