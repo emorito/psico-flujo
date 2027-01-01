@@ -6296,6 +6296,121 @@
         "mayores"
       ],
       "protocolo": "referido"
+    },
+    {
+      "id": "cshq-es_new",
+      "eje": 6,
+      "sigla": "CSHQ-es",
+      "alias": [
+        "CSHQ",
+        "hábitos de sueño infantil"
+      ],
+      "nombre": "Cuestionario de Hábitos de Sueño en Niños",
+      "en": "Children's Sleep Habits Questionnaire",
+      "constructo": "Hábitos y problemas de sueño en la infancia",
+      "tema": "sueno_y_ritmos_circadianos",
+      "sec": [],
+      "fuente": "informante",
+      "franjas": [
+        "niños"
+      ],
+      "protocolo": "disponible"
+    },
+    {
+      "id": "eaf_new",
+      "eje": 6,
+      "sigla": "EAF",
+      "alias": [
+        "AEAF",
+        "autoeficacia actividad física"
+      ],
+      "nombre": "Escala de Autoeficacia para la Actividad Física",
+      "en": "Self-efficacy Scale for Physical Activity",
+      "constructo": "Autoeficacia para la actividad física",
+      "tema": "alfabetizacion_y_conductas_de_salud",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "adultos"
+      ],
+      "protocolo": "disponible"
+    },
+    {
+      "id": "ccesva_new",
+      "eje": 6,
+      "sigla": "CCESVA",
+      "alias": [
+        "LSQA",
+        "estilos de vida adolescentes"
+      ],
+      "nombre": "Cuestionario de Cribado de Estilos de Vida en Adolescentes",
+      "en": "Lifestyle Screening Questionnaire in Adolescents",
+      "constructo": "Estilos de vida y conductas de riesgo en adolescentes",
+      "tema": "alfabetizacion_y_conductas_de_salud",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "adolescentes"
+      ],
+      "protocolo": "disponible"
+    },
+    {
+      "id": "spmsq-ve_new",
+      "eje": 5,
+      "sigla": "SPMSQ-VE",
+      "alias": [
+        "Pfeiffer",
+        "SPMSQ"
+      ],
+      "nombre": "Cuestionario de Pfeiffer, versión española",
+      "en": "Short Portable Mental Status Questionnaire",
+      "constructo": "Cribado breve de deterioro cognitivo",
+      "tema": "cribado_cognitivo_y_demencias",
+      "sec": [],
+      "fuente": "entrevista del evaluador",
+      "franjas": [
+        "mayores"
+      ],
+      "protocolo": "disponible"
+    },
+    {
+      "id": "frail-mx_new",
+      "eje": 4,
+      "sigla": "FRAIL-Mx",
+      "alias": [
+        "FRAIL",
+        "fragilidad"
+      ],
+      "nombre": "Escala FRAIL de fragilidad, validación mexicana",
+      "en": "FRAIL scale",
+      "constructo": "Fragilidad en personas mayores",
+      "tema": "funcionamiento_y_discapacidad",
+      "sec": [],
+      "fuente": "entrevista del evaluador",
+      "franjas": [
+        "mayores"
+      ],
+      "protocolo": "referido"
+    },
+    {
+      "id": "paq-c_new",
+      "eje": 6,
+      "sigla": "PAQ-C",
+      "alias": [
+        "PAQ",
+        "actividad física infantil"
+      ],
+      "nombre": "Cuestionario de Actividad Física para Niños",
+      "en": "Physical Activity Questionnaire for Older Children",
+      "constructo": "Actividad física en la infancia",
+      "tema": "alfabetizacion_y_conductas_de_salud",
+      "sec": [],
+      "fuente": "autoinforme",
+      "franjas": [
+        "niños",
+        "adolescentes"
+      ],
+      "protocolo": "referido"
     }
   ],
   "pruebas": [
